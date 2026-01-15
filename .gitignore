@@ -9,7 +9,7 @@ env/
 # Distribution / Packaging
 dist/
 build/
-*.spec
+
 
 # Application specific
 chrome_data/
